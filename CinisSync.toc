@@ -1,0 +1,27 @@
+## Interface: 16001
+## Title: |cffff8c1aCinisSync|r
+## Notes: Profils de guilde synchronisés : rôles, spés, métiers, recettes, commandes, dispos, banque de guilde et notes des joueurs PU (moyenne publique, commentaires privés). Export CSV (maître de guilde).
+## Version: 1.8.0
+## IconTexture: Interface\AddOns\CinisSync\Media\cinis
+## SavedVariables: CinisSyncDB
+
+Core.lua
+Data.lua
+Mats.lua
+Bank.lua
+Pugs.lua
+Wishes.lua
+Mains.lua
+Plates.lua
+Stats.lua
+Comm.lua
+Export.lua
+UI.lua
+UI_WhoAmI.lua
+UI_Roster.lua
+UI_Crafts.lua
+UI_Bank.lua
+UI_Pugs.lua
+UI_Combat.lua
+UI_HallOfFame.lua
+UI_Card.lua
